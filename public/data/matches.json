@@ -1,0 +1,23 @@
+{
+  "matches": [
+    {
+      "id": "sample_01",
+      "title": "Mumbai Tide vs Bengaluru Blaze",
+      "teams": [
+        "Mumbai Tide",
+        "Bengaluru Blaze"
+      ],
+      "shortTeams": [
+        "MT",
+        "BB"
+      ],
+      "venue": "Wankhede Stadium, Mumbai",
+      "date": "2026-04-12",
+      "source": "synthetic sample",
+      "file": "match_sample_01.json",
+      "summary": "192/5 vs 195/8 \u2014 Bengaluru Blaze won by 2 wickets",
+      "totalBalls": 236,
+      "winner": "Bengaluru Blaze"
+    }
+  ]
+}

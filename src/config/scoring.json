@@ -1,0 +1,13 @@
+{
+  "note": "Simplified fantasy points approximation for replay companion. Not affiliated with or identical to Dream11's official scoring system.",
+  "run": 1,
+  "fourBonus": 1,
+  "sixBonus": 2,
+  "duckPenalty": -2,
+  "wicket": 25,
+  "bowledLbwBonus": 8,
+  "catch": 8,
+  "runOut": 10,
+  "captainMultiplier": 2,
+  "viceCaptainMultiplier": 1.5
+}
